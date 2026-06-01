@@ -21,6 +21,10 @@ const GAS_PER_BYTE_EXECUTION_RESULT = 10_000_000n;
 
 const TERA_GAS = 1_000_000_000_000n;
 
+// Storage Gas
+const GAS_STORAGE_READ_BASE = TERA_GAS;
+const GAS_STORAGE_WRITE_BASE = TERA_GAS * 2n;
+
 // Makes it so you can do roughly 30 http requests with the current gas calculations.
 const GAS_HTTP_FETCH_BASE = TERA_GAS * 5n;
 
