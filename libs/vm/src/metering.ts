@@ -1,5 +1,5 @@
 import { Maybe, Result, type Unit } from "true-myth";
-import { VmError, VmErrorType } from "./errors";
+import { VmError, VmErrorType } from "./errors.js";
 
 const GAS_MULTIPLIER_EXEC = 15n;
 const GAS_MULTIPLIER_TALLY = 150n;

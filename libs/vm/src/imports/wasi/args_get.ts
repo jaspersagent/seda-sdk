@@ -1,6 +1,6 @@
-import { CallType, type GasMeter } from "../../metering";
+import { CallType, type GasMeter } from "../../metering.js";
 import type { VmCallData } from "../../types/vm-call-data.js";
-import { extractFunctionFromImportValue } from "../import-utils";
+import { extractFunctionFromImportValue } from "../import-utils.js";
 
 function getArgsBytesLength(args: string[]): number {
 	return args.reduce((acc, arg) => acc + arg.length + 1, 0);

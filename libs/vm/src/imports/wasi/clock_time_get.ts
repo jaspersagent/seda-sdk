@@ -1,6 +1,6 @@
 import type { Maybe } from "true-myth";
 import type { WASI } from "uwasi";
-import { CallType, type GasMeter } from "../../metering";
+import { CallType, type GasMeter } from "../../metering.js";
 import type { VmAdapter } from "../../types/vm-adapter";
 
 const ABI_WASI_CLOCK_MONOTONIC = 1;

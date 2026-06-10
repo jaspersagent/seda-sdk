@@ -1,5 +1,5 @@
-import { CallType, type GasMeter } from "../../metering";
-import { extractFunctionFromImportValue } from "../import-utils";
+import { CallType, type GasMeter } from "../../metering.js";
+import { extractFunctionFromImportValue } from "../import-utils.js";
 
 export function random_get(
 	gasMeter: GasMeter,

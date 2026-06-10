@@ -1,4 +1,4 @@
-import { VmError } from "../errors";
+import { VmError } from "../errors.js";
 
 export function extractFunctionFromImportValue(
 	name: string,

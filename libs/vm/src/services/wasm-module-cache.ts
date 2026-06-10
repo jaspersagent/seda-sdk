@@ -1,6 +1,6 @@
 import type { Maybe } from "true-myth";
 import type { VmCallData } from "../types/vm-call-data";
-import { CapacityMap } from "./capacity-map";
+import { CapacityMap } from "./capacity-map.js";
 
 export class WasmModuleCache {
 	private map: CapacityMap<string, WebAssembly.Module>;
