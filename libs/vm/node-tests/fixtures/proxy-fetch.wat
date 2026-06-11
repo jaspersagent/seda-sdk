@@ -1,0 +1,13 @@
+(module
+  (import "seda_v1" "proxy_http_fetch" (func $proxy_http_fetch (param i32 i32) (result i32)))
+  (import "seda_v1" "call_result_write" (func $call_result_write (param i32 i32)))
+  (import "seda_v1" "execution_result" (func $execution_result (param i32 i32)))
+  (memory (export "memory") 1)
+  (data (i32.const 0) "{\"url\":\"http://proxy.example/feed\",\"options\":{\"method\":\"GET\",\"headers\":{}}}")
+  (func (export "_start")
+    (local $len i32)
+    (local.set $len (call $proxy_http_fetch (i32.const 0) (i32.const 75)))
+    (call $call_result_write (i32.const 4096) (local.get $len))
+    (call $execution_result (i32.const 4096) (local.get $len))
+  )
+)
